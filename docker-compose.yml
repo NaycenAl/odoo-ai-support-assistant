@@ -21,6 +21,7 @@ services:
       PASSWORD: odoo
     volumes:
       - odoo-data:/var/lib/odoo
+      - ./addons:/mnt/extra-addons
 
 volumes:
   db-data:
